@@ -10,9 +10,9 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tfaperformance.com/terms.html">
 <meta property="og:site_name" content="TFA Performance">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>T</text></svg>">
+<link rel="icon" href="/assets/brand-logo.png">
 <style>
-:root{--blue:#004592;--teal:#34808F;--amber:#F8A03F;--mist:#F5F7FA;--slate:#4A5470;--line:#E2E8F0;--white:#fff;--ink:#14264E;--navy:#0B153A;--body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--display:'Space Grotesk','Inter',system-ui,sans-serif}
+:root{--blue:#004592;--teal:#2A9D8F;--amber:#FBAD3F;--mist:#F5F7FA;--slate:#4A5A70;--line:#E2E8F0;--white:#fff;--ink:#14264E;--navy:#0B1F3A;--body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--display:'Space Grotesk','Inter',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-decoration:none}
@@ -22,7 +22,8 @@ header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:bl
 .nav{display:flex;align-items:center;justify-content:space-between;height:88px;max-width:1180px;margin:0 auto;padding:0 24px}
 .logo{display:flex;align-items:center;gap:12px;color:var(--ink);font-family:var(--display);font-weight:800;letter-spacing:-.02em;font-size:22px}
 .logo:hover{text-decoration:none}
-.brand-logo{width:40px;height:40px;border-radius:10px;background:var(--blue);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:22px}
+.brand-logo{display:inline-block;background:url(/assets/brand-logo.png) center/contain no-repeat;flex:none}
+.logo-word{font-family:var(--display);font-weight:800}
 .nav ul{display:flex;gap:34px;list-style:none;align-items:center}
 .nav ul a{color:var(--ink);font-weight:600;font-size:15px}
 .btn{display:inline-block;background:var(--blue);color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;border:1px solid var(--blue)}
@@ -36,9 +37,7 @@ header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:bl
 .policy-body{max-width:780px}
 .policy-body h2{font-family:var(--display);font-size:26px;letter-spacing:-.02em;margin:40px 0 12px}
 .policy-body p{color:var(--slate);margin-bottom:14px}
-.policy-body ul{color:var(--slate);margin:0 0 14px 20px}
-.policy-body li{margin-bottom:8px}
-.policy-body .note{border-left:4px solid var(--amber);background:var(--mist);padding:14px 18px;border-radius:0 12px 12px 0}
+.policy-body .doc-footer{border-top:1px solid var(--line);padding-top:20px;margin-top:40px;font-size:14px}
 footer{background:#071529;color:#cbd5e1;padding:64px 0 32px}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;padding-bottom:32px}
 footer h4{color:#fff;font-size:15px;margin-bottom:14px}
@@ -46,6 +45,7 @@ footer ul{list-style:none}
 footer li{margin-bottom:10px}
 footer a{color:#cbd5e1}
 .foot-brand{font-family:var(--display);color:#fff;font-weight:800;font-size:20px;margin-bottom:12px}
+.foot-logo{display:inline-block}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
 @media(max-width:760px){.nav ul{display:none}.foot-grid{grid-template-columns:1fr 1fr}}
 </style>
@@ -53,7 +53,7 @@ footer a{color:#cbd5e1}
 <body>
 <header>
 <div class="nav">
-<a class="logo" href="index.html"><span class="brand-logo" aria-hidden="true">T</span><span>TFA Performance</span></a>
+<a class="logo" href="index.html" aria-label="TFA Performance home"><span class="brand-logo" aria-hidden="true" style="width:84px;height:67px"></span><span class="logo-word">TFA Performance</span></a>
 <ul>
 <li><a href="index.html#solutions">Solutions</a></li>
 <li><a href="index.html#approach">Approach</a></li>
@@ -71,42 +71,62 @@ footer a{color:#cbd5e1}
 <p class="lead">Effective date: December 18, 2026</p>
 </div></section>
 <section class="policy"><div class="wrap policy-body">
-<p class="note">DRAFT &mdash; Status: This document is a draft prepared for review and adaptation by the responsible organisation. It is not legal advice and has not yet been published.</p>
-<h2>1. Introduction</h2>
-<p>These Terms of Service (&ldquo;Terms&rdquo;) govern your use of the TFA Performance website and services. By using this website, you agree to these Terms. If you do not agree, please do not use this website.</p>
-<h2>2. Use of the website</h2>
-<p>You agree to use this website only for lawful purposes and in accordance with these Terms. You must not:</p>
-<ul>
-<li>Use the website in any way that violates applicable law or regulations.</li>
-<li>Attempt to gain unauthorised access to the website, its systems, or other users&rsquo; accounts.</li>
-<li>Interfere with the operation of the website or its security features.</li>
-<li>Use the website to transmit harmful, misleading, or unlawful content.</li>
-</ul>
-<h2>3. Services and assessments</h2>
-<p>We offer education, coaching, and content services, including readiness assessments. Information provided through the website is for general information and does not constitute professional advice. Results of any assessment are indicative only and do not guarantee any outcome.</p>
-<h2>4. Intellectual property</h2>
-<p>All content on this website, including text, graphics, logos, and materials, is owned by TFA Performance or its licensors and is protected by applicable intellectual property laws. You may not reproduce, distribute, or modify content from this website without our prior written permission, except for personal, non-commercial use.</p>
-<h2>5. Third-party links</h2>
-<p>This website may contain links to third-party websites. We are not responsible for the content or practices of those websites.</p>
-<h2>6. Disclaimer</h2>
-<p>This website and its services are provided &ldquo;as is&rdquo; and &ldquo;as available&rdquo; without warranties of any kind, whether express or implied, including warranties of merchantability, fitness for a particular purpose, or non-infringment.</p>
-<h2>7. Limitation of liability</h2>
-<p>To the maximum extent permitted by law, TFA Performance is not liable for any indirect, incidental, or consequential damages arising from your use of this website or services.</p>
-<h2>8. Indemnification</h2>
-<p>You agree to indemnify and hold harmless TFA Performance, its officers, directors, employees, and agents from any claims, damages, or expenses arising from your use of this website or your breach of these Terms.</p>
-<h2>9. Changes to these terms</h2>
-<p>We may update these Terms from time to time. The updated version will be posted on this page with a new effective date. Continued use of the website after changes take effect constitutes your acceptance of the updated Terms.</p>
-<h2>10. Governing law</h2>
-<p>These Terms are governed by the laws of [jurisdiction to be confirmed by the organisation]. Any disputes arising from these Terms will be resolved in the courts of [jurisdiction to be confirmed by the organisation].</p>
-<h2>11. Contact us</h2>
-<p>If you have questions about these Terms, contact us at: [contact email to be confirmed by the organisation]. Or at: TFA Performance, [address to be confirmed by the organisation].</p>
+<p><strong>Entity:</strong> TFA Performance is the US and global brand of TFA Solution Org LLC, a New Jersey limited liability company (&quot;TFA Performance&quot;, &quot;we&quot;, &quot;us&quot;, &quot;our&quot;). These Terms govern your access to and use of tfaperformance.com (the &quot;Site&quot;) and the services we provide through it, including curriculum and content development, learning platform services, health education programs, workforce learning and development, Tutor For Globe coaching, and the Curriculum &amp; Platform Readiness Assessment (together, the &quot;Services&quot;).</p>
+<p>By using the Site or the Services, or by entering into an engagement with us, you agree to these Terms. If you accept on behalf of a company or other legal entity, you represent that you have authority to bind that entity, and &quot;you&quot; refers to that entity.</p>
+<h2>1. The Services</h2>
+<p>1.1 Subject to these Terms and any written agreement between us (a &quot;Service Agreement&quot;), we grant you a limited, revocable, non-exclusive, non-transferable right to access and use the Services for your internal purposes.</p>
+<p>1.2 Where a Service Agreement, proposal, or invoice conflicts with these Terms, the Service Agreement controls for that engagement.</p>
+<p>1.3 We may improve, modify, or discontinue features of the Services from time to time. We will give reasonable notice of changes that materially reduce a Service you are actively using under a Service Agreement.</p>
+<h2>2. Acceptable use</h2>
+<p>You agree not to use the Services to: (a) infringe any person&rsquo;s intellectual property or other rights, or violate any applicable law; (b) post, transmit, or store content that is unlawful, harmful, or deceptive, or that contains malicious code; (c) interfere with, disrupt, or place an undue burden on the Services or the networks connected to them; (d) attempt to gain unauthorised access to the Services, other accounts, or our systems; (e) copy, frame, or mirror any part of the Site or Services, or reverse engineer them, except as permitted by law; (f) falsely imply sponsorship or association with TFA Performance or TFA Solution Org LLC; or (g) facilitate phishing, spamming, or other technical abuse.</p>
+<h2>3. Accounts and credentials</h2>
+<p>Some Services (including learning platforms we operate for clients) require accounts. You are responsible for keeping usernames, passwords, and other credentials confidential and for all activity that occurs under them. Tell us promptly if you suspect unauthorised use. We may suspend credentials we reasonably believe have been compromised.</p>
+<h2>4. Fees and payment</h2>
+<p>4.1 Fees for paid Services are set out in the applicable Service Agreement, proposal, or invoice. The Site does not publish prices, and no fee is agreed until confirmed in writing.</p>
+<p>4.2 Unless otherwise stated in writing, fees are exclusive of taxes, levies, and duties; you are responsible for those amounts except taxes assessed on our net income.</p>
+<p>4.3 Invoices are payable on the terms stated on the invoice. Amounts not paid when due may pause the related Services until paid.</p>
+<p>4.4 Fees already earned for work performed or periods elapsed are non-refundable except as stated in the applicable Service Agreement or required by law.</p>
+<h2>5. Client content</h2>
+<p>5.1 You retain all right, title, and interest in the data, files, and materials you or your users provide to us (&quot;Client Content&quot;). You grant us a non-exclusive, worldwide, royalty-free licence to use, copy, store, transmit, and modify Client Content only as needed to provide the Services.</p>
+<p>5.2 You are responsible for obtaining the rights and permissions needed to provide Client Content to us, and for ensuring Client Content does not violate any law or third-party right.</p>
+<p>5.3 Where Services involve personal data of your learners, employees, or customers, you act as the data controller and we act as a processor on your behalf, as further described in our Privacy Policy and any data processing terms in your Service Agreement.</p>
+<h2>6. Our materials and feedback</h2>
+<p>6.1 The Site and Services &mdash; including their design, text, graphics, curriculum frameworks (including PCTF), software, and other materials (&quot;Materials&quot;) &mdash; belong to TFA Solution Org LLC or our licensors and are protected by intellectual property laws. Except as expressly authorised in writing, you may not use the Materials.</p>
+<p>6.2 Deliverables created for you under a Service Agreement are licensed or assigned as stated in that agreement.</p>
+<p>6.3 If you give us suggestions, ideas, or feedback about the Services, we may use them without restriction or obligation to you.</p>
+<h2>7. Third-party products</h2>
+<p>The Services may interoperate with third-party products or link to third-party websites. We do not warrant third-party products, and your use of them is governed by the third party&rsquo;s own terms and privacy policy.</p>
+<h2>8. Suspension and termination</h2>
+<p>8.1 You may terminate an engagement as stated in its Service Agreement.</p>
+<p>8.2 We may suspend or terminate your access to the Services if you breach these Terms or use the Services in a way that creates risk or possible legal exposure for us or others. Where practical, we will give notice and a chance to cure before termination for breach.</p>
+<p>8.3 On termination, your right to use the Services ends. Sections that by their nature should survive &mdash; including 4 (fees owed), 5, 6, 9, 10, and 11 &mdash; survive termination.</p>
+<h2>9. Warranties and disclaimers</h2>
+<p>9.1 We warrant that we will provide the Services with reasonable care and skill.</p>
+<p>9.2 Except as stated in 9.1 and in any Service Agreement, the Site and Services are provided &quot;as is&quot; and &quot;as available&quot;, and we disclaim all other warranties, express or implied, including merchantability, fitness for a particular purpose, and non-infringement, to the maximum extent permitted by law.</p>
+<h2>10. Indemnification</h2>
+<p>10.1 We will defend you against a third-party claim that a paid Service, used as authorised under these Terms, infringes a United States patent or registered copyright, and indemnify you against damages and reasonable legal fees finally awarded for that claim. If a Service becomes the subject of such a claim, we may procure the right for you to continue using it, replace or modify it so it is non-infringing, or terminate the affected Service and refund prepaid fees for the unused period. This section states our entire obligation for intellectual property infringement claims.</p>
+<p>10.2 You will defend and indemnify us against third-party claims arising from your Client Content, your use of the Services in breach of these Terms, or your violation of applicable law.</p>
+<h2>11. Limitation of liability</h2>
+<p>11.1 To the maximum extent permitted by law, neither party is liable for indirect, incidental, special, consequential, or punitive damages, or for lost profits or revenues, even if advised of the possibility.</p>
+<p>11.2 Our total liability arising out of or relating to the Services is limited to the amounts you paid us for the Services giving rise to the claim during the twelve (12) months before the claim arose (or USD 100 if you have paid nothing, for example for the free Readiness Assessment).</p>
+<h2>12. Disputes; governing law</h2>
+<p>12.1 These Terms are governed by the laws of the State of New Jersey, without regard to its conflict-of-laws rules.</p>
+<p>12.2 Before filing any claim, the parties will try in good faith to resolve the dispute through discussion for thirty (30) days.</p>
+<p>12.3 Any dispute not resolved under 12.2 will be resolved by binding arbitration administered in New Jersey, and the parties waive jury trial and participation in class actions, except that either party may seek injunctive relief in a court of competent jurisdiction and either party may bring an individual claim in small claims court.</p>
+<h2>13. General</h2>
+<p>13.1 Notices under these Terms may be given by email or through the Site. Contact us at admin@tfalearning.com or through the assessment form at tfaperformance.com/assessment.html.</p>
+<p>13.2 You may not assign these Terms without our written consent; we may assign them in connection with a reorganisation or sale of our business.</p>
+<p>13.3 These Terms, together with any Service Agreement, are the entire agreement between us about the Services and supersede prior discussions on that subject.</p>
+<p>13.4 If any provision is held unenforceable, the remaining provisions continue in full effect. Failure to enforce a provision is not a waiver of it.</p>
+<p>13.5 We may update these Terms from time to time; the version in effect at the time of your engagement applies to that engagement, and continued use of the Site after an update takes effect constitutes acceptance of the updated Terms for Site use.</p>
+<p class="doc-footer">Effective date: December 18, 2026. TFA Performance &middot; TFA Solution Org LLC &middot; tfaperformance.com</p>
 </div></section>
 </main>
 <footer>
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<div class="foot-brand">TFA Performance</div>
+<a class="foot-logo" href="index.html"><span class="brand-logo" role="img" aria-label="TFA Performance" style="width:120px;height:96px"></span></a>
 <p>Evidence-based learning for health, education and workforce teams.</p>
 </div>
 <div>
