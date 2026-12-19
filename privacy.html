@@ -10,9 +10,9 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tfaperformance.com/privacy.html">
 <meta property="og:site_name" content="TFA Performance">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>T</text></svg>">
+<link rel="icon" href="/assets/brand-logo.png">
 <style>
-:root{--blue:#004592;--teal:#34808F;--amber:#F8A03F;--mist:#F5F7FA;--slate:#4A5470;--line:#E2E8F0;--white:#fff;--ink:#14264E;--navy:#0B153A;--body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--display:'Space Grotesk','Inter',system-ui,sans-serif}
+:root{--blue:#004592;--teal:#2A9D8F;--amber:#FBAD3F;--mist:#F5F7FA;--slate:#4A5A70;--line:#E2E8F0;--white:#fff;--ink:#14264E;--navy:#0B1F3A;--body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;--display:'Space Grotesk','Inter',system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--body);color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-decoration:none}
@@ -22,7 +22,8 @@ header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:bl
 .nav{display:flex;align-items:center;justify-content:space-between;height:88px;max-width:1180px;margin:0 auto;padding:0 24px}
 .logo{display:flex;align-items:center;gap:12px;color:var(--ink);font-family:var(--display);font-weight:800;letter-spacing:-.02em;font-size:22px}
 .logo:hover{text-decoration:none}
-.brand-logo{width:40px;height:40px;border-radius:10px;background:var(--blue);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:22px}
+.brand-logo{display:inline-block;background:url(/assets/brand-logo.png) center/contain no-repeat;flex:none}
+.logo-word{font-family:var(--display);font-weight:800}
 .nav ul{display:flex;gap:34px;list-style:none;align-items:center}
 .nav ul a{color:var(--ink);font-weight:600;font-size:15px}
 .btn{display:inline-block;background:var(--blue);color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;border:1px solid var(--blue)}
@@ -36,9 +37,7 @@ header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:bl
 .policy-body{max-width:780px}
 .policy-body h2{font-family:var(--display);font-size:26px;letter-spacing:-.02em;margin:40px 0 12px}
 .policy-body p{color:var(--slate);margin-bottom:14px}
-.policy-body ul{color:var(--slate);margin:0 0 14px 20px}
-.policy-body li{margin-bottom:8px}
-.policy-body .note{border-left:4px solid var(--amber);background:var(--mist);padding:14px 18px;border-radius:0 12px 12px 0}
+.policy-body .doc-footer{border-top:1px solid var(--line);padding-top:20px;margin-top:40px;font-size:14px}
 footer{background:#071529;color:#cbd5e1;padding:64px 0 32px}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px;padding-bottom:32px}
 footer h4{color:#fff;font-size:15px;margin-bottom:14px}
@@ -46,6 +45,7 @@ footer ul{list-style:none}
 footer li{margin-bottom:10px}
 footer a{color:#cbd5e1}
 .foot-brand{font-family:var(--display);color:#fff;font-weight:800;font-size:20px;margin-bottom:12px}
+.foot-logo{display:inline-block}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
 @media(max-width:760px){.nav ul{display:none}.foot-grid{grid-template-columns:1fr 1fr}}
 </style>
@@ -53,7 +53,7 @@ footer a{color:#cbd5e1}
 <body>
 <header>
 <div class="nav">
-<a class="logo" href="index.html"><span class="brand-logo" aria-hidden="true">T</span><span>TFA Performance</span></a>
+<a class="logo" href="index.html" aria-label="TFA Performance home"><span class="brand-logo" aria-hidden="true" style="width:84px;height:67px"></span><span class="logo-word">TFA Performance</span></a>
 <ul>
 <li><a href="index.html#solutions">Solutions</a></li>
 <li><a href="index.html#approach">Approach</a></li>
@@ -71,51 +71,47 @@ footer a{color:#cbd5e1}
 <p class="lead">Effective date: December 18, 2026</p>
 </div></section>
 <section class="policy"><div class="wrap policy-body">
-<p class="note">DRAFT &mdash; Status: This document is a draft prepared for review and adaptation by the responsible organisation. It is not legal advice and has not yet been published.</p>
-<h2>1. Introduction</h2>
-<p>TFA Performance (&ldquo;we&rdquo;, &ldquo;us&rdquo;, &ldquo;our&rdquo;) provides education, coaching and content services. This Privacy Policy explains what personal data we collect, how we use it, and the choices you have.</p>
-<h2>2. What we collect</h2>
-<p>We collect the following types of information:</p>
-<ul>
-<li><strong>Information you provide directly</strong> &mdash; such as your name, email address, and any details you submit through forms on this website, including assessment and contact forms.</li>
-<li><strong>Information collected automatically</strong> &mdash; such as pages visited, the time of your visit, and basic technical information (for example, browser type and device type).</li>
-<li><strong>Information from third parties</strong> &mdash; such as limited data from analytics and hosting providers used to operate this website.</li>
-</ul>
-<h2>3. How we use your information</h2>
-<p>We use the information we collect to:</p>
-<ul>
-<li>Provide and improve our services and website.</li>
-<li>Respond to your enquiries and requests.</li>
-<li>Send you information about our services if you have asked to receive it.</li>
-<li>Analyse how visitors use the website so we can improve it.</li>
-</ul>
-<h2>4. Cookies and analytics</h2>
-<p>This website may use cookies and similar technologies to understand how visitors use the site and to improve it. You can control cookies through your browser settings.</p>
-<h2>5. How we share your information</h2>
-<p>We do not sell your personal information. We share information only:</p>
-<ul>
-<li>With service providers who help us operate the website and deliver our services.</li>
-<li>When required by law or to protect our rights and the safety of others.</li>
-</ul>
-<h2>6. Data security</h2>
-<p>We take reasonable steps to protect your personal information from unauthorised access, loss, or misuse. No system is completely secure, and we cannot guarantee absolute security.</p>
-<h2>7. Data retention</h2>
-<p>We keep personal information only for as long as needed for the purposes described in this policy, or as required by law.</p>
-<h2>8. Your rights</h2>
-<p>Depending on where you live, you may have rights to access, correct, or delete your personal information, or to object to or limit its use. To make a request, contact us using the details below.</p>
-<h2>9. Children&rsquo;s privacy</h2>
-<p>This website is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
-<h2>10. Changes to this policy</h2>
-<p>We may update this Privacy Policy from time to time. The updated version will be posted on this page with a new effective date.</p>
-<h2>11. Contact us</h2>
-<p>If you have questions about this Privacy Policy, or would like to exercise your rights, contact us at: [contact email to be confirmed by the organisation]. Or at: TFA Performance, [address to be confirmed by the organisation].</p>
+<p>TFA Performance is the US and global brand of TFA Solution Org LLC (&quot;TFA Performance&quot;, &quot;we&quot;, &quot;us&quot;, &quot;our&quot;). This Policy explains what personal data we collect through tfaperformance.com (the &quot;Site&quot;) and our services &mdash; curriculum and content development, learning platforms, health education, workforce learning and development, Tutor For Globe coaching, and the Curriculum &amp; Platform Readiness Assessment (the &quot;Services&quot;) &mdash; how we use it, and the choices and rights you have.</p>
+<h2>1. Applicability</h2>
+<p>This Policy applies to personal data we process as a controller: data about visitors to the Site, people who contact us or request a Readiness Assessment, coaching clients, and our client organisations&rsquo; representatives. Where we operate a learning platform or program for a client organisation and handle data about that organisation&rsquo;s learners or employees on its instructions, we act as a processor; that processing is governed by the client organisation&rsquo;s privacy notice and our agreement with it, and questions about it should be directed to that organisation.</p>
+<h2>2. Information we collect</h2>
+<p><strong>Information you give us.</strong> When you request a Readiness Assessment, contact us, or book coaching, we collect the details you provide &mdash; typically your name, email address, organisation, role, and the contents of your message or request, including any sample materials you share for assessment.</p>
+<p><strong>Information from clients.</strong> Client organisations give us the contact details of their representatives and, for platform and program work, the learner or employee information needed to deliver the Services (handled as processor data under Section 1).</p>
+<p><strong>Payment information.</strong> Where you pay us, payments are handled by our payment providers; we receive confirmations and limited billing details, not full card numbers.</p>
+<p><strong>Website and technical information.</strong> When you visit the Site, our hosting provider may record standard technical data such as IP address, browser type, and pages visited, in server logs used to operate and secure the Site.</p>
+<p><strong>Cookies.</strong> The Site uses cookies and similar technologies needed for it to function and stay secure, and to understand how it is used. We do not use cookies to sell your personal data.</p>
+<h2>3. How we use information we collect</h2>
+<p>We use personal data to: provide, operate, and improve the Site and Services; respond to enquiries and Readiness Assessment requests and send the written assessment; deliver coaching and programs, including scheduling and follow-ups; process transactions and send confirmations and invoices; send administrative messages such as updates, security alerts, and support notices; protect the security and integrity of the Site and Services; and comply with legal obligations. Where we send marketing communications, we do so only as permitted by law, and you can opt out at any time using the unsubscribe link or by contacting us.</p>
+<h2>4. Information sharing</h2>
+<p>We do not sell your personal data. We share it only: with service providers who help us run the Site and Services (for example hosting, email, and payment processing), under instructions and confidentiality obligations; with partners involved in delivering a program you are part of, where needed for that program; where required by law, legal process, or to protect rights, safety, and security; and in connection with a reorganisation or sale of our business, subject to this Policy. Where a client&rsquo;s data is concerned, we share processor data only as instructed by that client.</p>
+<h2>5. International transfers</h2>
+<p>We are based in the United States and work with clients internationally. If you provide personal data from outside the United States, it will be transferred to and processed in the United States and other countries where we or our providers operate, which may have data protection laws different from those in your country.</p>
+<h2>6. Data subject rights and choices</h2>
+<p>Subject to applicable law, you may request access to, correction of, a copy of, or deletion of your personal data, and may object to or ask us to restrict certain processing. To make a request, email admin@tfalearning.com, identifying yourself and the request; we will respond in accordance with applicable law and within the time it requires. If you no longer wish to receive marketing emails, use the unsubscribe link in any such email.</p>
+<p><strong>Cookies.</strong> You can control cookies through your browser settings. Disabling cookies may affect parts of the Site.</p>
+<h2>7. Data security</h2>
+<p>We implement appropriate physical, technical, and administrative measures to protect personal data against accidental or unlawful destruction, loss, alteration, and unauthorised disclosure or access, including access controls and encryption in transit where appropriate.</p>
+<h2>8. Data retention</h2>
+<p>We keep personal data only as long as needed for the purposes in Section 3 or to comply with legal obligations. In deciding how long to keep data we consider: the purpose for which it was collected (for example, contact details are kept while a client relationship is active so we can provide support); the volume, nature, and sensitivity of the data; the potential risk of harm from unauthorised use or disclosure; whether the purpose can be achieved with less data; and legal requirements such as accounting and tax record retention. When a retention period expires, we delete or destroy the data, or, where deletion is not technically possible, secure it against further use.</p>
+<h2>9. Children</h2>
+<p>The Site and our coaching Services are directed to adults and organisations. Where a client organisation&rsquo;s program involves minors (for example, learners in a school program), that data is processor data governed by Section 1 and the organisation&rsquo;s own notices and consents.</p>
+<h2>10. Jurisdiction-specific notices</h2>
+<p><strong>EEA, UK, and Switzerland.</strong> &quot;Personal data&quot; has the meaning given by the GDPR and UK GDPR. Our legal bases for processing controller data are: performance of a contract (providing Services you or your organisation requested); legitimate interests (operating, securing, and improving the Site and Services, and administering client relationships, where those interests are not overridden by your rights); legal obligation (invoicing, tax, and accounting records); and consent, where we rely on it, which you may withdraw at any time.</p>
+<p><strong>California.</strong> California residents may request information about the categories of personal data we collect and disclose, request a copy, and request deletion or correction, as described in Section 6. We do not &quot;sell&quot; or &quot;share&quot; personal data as those terms are defined in the CCPA, and we will not discriminate against you for exercising your rights.</p>
+<h2>11. Notification of changes</h2>
+<p>We may update this Policy from time to time in response to legal, regulatory, or operational changes. We will post the updated Policy on the Site with its effective date, and provide notice of material changes as required by applicable law.</p>
+<h2>12. English language controls</h2>
+<p>Translations of this Policy, if any, are provided for convenience only; the English version controls in case of any conflict.</p>
+<h2>13. Contact information</h2>
+<p>TFA Solution Org LLC (TFA Performance)<br>26 Kramer Court, Florence, NJ 08518, United States<br>Email: admin@tfalearning.com &middot; Web: the assessment form at tfaperformance.com/assessment.html</p>
+<p class="doc-footer">Effective date: December 18, 2026. TFA Performance &middot; TFA Solution Org LLC &middot; tfaperformance.com</p>
 </div></section>
 </main>
 <footer>
 <div class="wrap">
 <div class="foot-grid">
 <div>
-<div class="foot-brand">TFA Performance</div>
+<a class="foot-logo" href="index.html"><span class="brand-logo" role="img" aria-label="TFA Performance" style="width:120px;height:96px"></span></a>
 <p>Evidence-based learning for health, education and workforce teams.</p>
 </div>
 <div>
